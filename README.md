@@ -31,7 +31,7 @@ Public access to these repositories does not, by itself, grant permission to rep
 
 Unless expressly stated otherwise, all rights in SSIAR-developed materials are reserved. Third-party materials remain subject to their respective licences and terms.
 
-Please refer to our **[SSIAR Terms of Use](https://github.com/SSIAR/TermsofUse)** for the general conditions governing the use of our digital resources.
+Please refer to our **[SSIAR Terms of Use](https://research.artofliving.org/terms-of-use)** for the general conditions governing the use of our digital resources.
 
 Repository-specific terms are also available here:
 

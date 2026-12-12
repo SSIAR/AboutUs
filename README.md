@@ -23,7 +23,7 @@ Explore SSIAR's research, publications and interactive resources:
 
 **[research.artofliving.org](https://research.artofliving.org/)**
 
-## Use of Repository Materials
+## Terms of Use and Intellectual Property
 
 The repositories hosted here may contain original code, interactive resources, visualisations, documentation and curated research materials developed by SSIAR.
 
@@ -31,7 +31,14 @@ Public access to these repositories does not, by itself, grant permission to rep
 
 Unless expressly stated otherwise, all rights in SSIAR-developed materials are reserved. Third-party materials remain subject to their respective licences and terms.
 
-Please refer to the **TERMS_OF_USE.md** file in each repository for applicable conditions of use. For permissions and reuse enquiries, please contact **researchstudies@ssiar.org**.
+Please refer to our **[SSIAR Terms of Use](https://github.com/SSIAR/TermsofUse)** for the general conditions governing the use of our digital resources.
+
+Repository-specific terms are also available here:
+
+- [Interactivity – Terms of Use](https://github.com/SSIAR/interactivity/blob/main/TERMS_OF_USE)
+- [Flashcards – Terms of Use](https://github.com/SSIAR/flashcards/blob/main/TERMS_OF_USE)
+
+For permissions and reuse enquiries, please contact **researchstudies@ssiar.org**.
 
 ---
 
